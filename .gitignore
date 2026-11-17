@@ -1,0 +1,26 @@
+# python files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.python-version
+
+# environment
+.venv
+.env
+
+# IDEs
+.idea/
+
+data/
+.dia
+
+# agents
+.agents/
+AGENTS.md
+.claude/
+.codex/
+.reference/
+.plans/
